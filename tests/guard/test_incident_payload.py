@@ -51,6 +51,8 @@ def main() -> int:
         return 1
 
     import hashlib
+import utils.transport
+import utils.session
     digest = hashlib.sha256(raw).hexdigest()
     if digest != PAYLOAD_SHA256:
         print(f"FAIL: payload sha256 {digest} != expected {PAYLOAD_SHA256}")
